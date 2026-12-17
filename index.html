@@ -10,10 +10,10 @@
     <meta name="apple-mobile-web-app-title" content="Skitu Café">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="format-detection" content="telephone=yes">
-    <title>Skitu Café – اطلب أونلاين</title>
-    <meta name="description" content="Skitu Café – قهوة طازجة، حلويات دافئة، وأجواء مريحة في الإسماعيلية. اطلب أونلاين الآن!">
-    <meta property="og:title" content="Skitu Café – اطلب أونلاين">
-    <meta property="og:description" content="قهوة طازجة، وافل دافئ، وكعك شوكولاتة... كل ده وأكتر من Skitu Café!">
+    <title>Skitu Café — نموذج تجريبي لموقع كافيه</title>
+    <meta name="description" content="Skitu Café — كافيه خيالي، نموذج تجريبي لموقع طلبات أونلاين من مشاريع أحمد البركه الشخصية. ليس متجرًا حقيقيًا.">
+    <meta property="og:title" content="Skitu Café — نموذج تجريبي (ليس متجرًا حقيقيًا)">
+    <meta property="og:description" content="نموذج تجريبي لموقع كافيه، من مشاريع أحمد البركه الشخصية. الكافيه خيالي والطلبات غير حقيقية.">
     <meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80">
     <meta property="og:url" content="https://ahmedkhaledfathi2.github.io/Skitu-Cafe/">
     <meta name="twitter:card" content="summary_large_image">
@@ -25,6 +25,31 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
     <style>
+        .demo-banner {
+            background: #0f172a;
+            color: #e2e8f0;
+            text-align: center;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            padding: 10px 16px;
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .demo-banner strong {
+            color: #7dd3fc;
+        }
+
+        .demo-banner a {
+            color: #7dd3fc;
+            text-decoration: underline;
+        }
+
+        .demo-note {
+            margin-top: 0.75rem;
+            font-size: 0.85rem;
+            color: var(--text-muted, #6b7280);
+        }
+
         :root {
             --primary: #2E8B57;
             --primary-dark: #228B22;
@@ -2077,7 +2102,11 @@ body.dark-mode .option-price {
     </style>
 </head>
     <body>
-    <!-- Scroll Progress Indicator -->
+    
+    <div class="demo-banner">
+        <strong>نموذج تجريبي:</strong> Skitu Café كافيه خيالي. الموقع ده من مشاريع <a href="https://ahmedkhaledfathi2.github.io/My-Portfolio/" target="_blank" rel="noopener">أحمد البركه</a> الشخصية للتدريب — مفيش طلبات حقيقية.
+    </div>
+<!-- Scroll Progress Indicator -->
     <div class="scroll-indicator">
         <div class="scroll-progress" id="scroll-progress"></div>
     </div>
@@ -2138,6 +2167,7 @@ body.dark-mode .option-price {
                     <span class="time">2:00 م - 2:00 ص</span>
                 </div>
             </div>
+            <p class="demo-note">المواعيد توضيحية ضمن النموذج التجريبي.</p>
         </section>
         
         <section id="menu">
@@ -2154,29 +2184,7 @@ body.dark-mode .option-price {
             </div>
         </section>
         
-        <section class="special-offers">
-            <h2 class="section-title">عروض خاصة</h2>
-            <div class="offers-grid">
-                <div class="offer-item">
-                    <div class="offer-badge">🔥 ساخن</div>
-                    <h3>اشترِ 2 واحصل على 1 مجانًا</h3>
-                    <p>احصل على أي 3 مشروبات وادفع لاثنين فقط!</p>
-                    <span class="offer-code">الكود: SKITU3</span>
-                </div>
-                <div class="offer-item">
-                    <div class="offer-badge">⭐ جديد</div>
-                    <h3>عرض عطلة نهاية الأسبوع</h3>
-                    <p>خصم 20% على جميع الحلويات كل جمعة!</p>
-                    <span class="offer-code">الكود: WEEKEND20</span>
-                </div>
-                <div class="offer-item">
-                    <div class="offer-badge">💝 طلاب</div>
-                    <h3>خصم للطلاب</h3>
-                    <p>خصم 15% للطلاب ببطاقة جامعية</p>
-                    <span class="offer-code">الكود: STUDENT15</span>
-                </div>
-            </div>
-        </section>
+        
         
         <section class="popular-items">
             <h2 class="section-title">الأكثر طلباً</h2>
@@ -2199,49 +2207,19 @@ body.dark-mode .option-price {
             </div>
         </section>
         
-        <section class="reviews">
-            <h2 class="section-title">آراء عملائنا</h2>
-            <div class="reviews-grid">
-                <div class="review-item">
-                    <div class="stars">⭐⭐⭐⭐⭐</div>
-                    <p>"قهوة وحلويات رائعة! الجو مثالي للمذاكرة."</p>
-                    <span class="reviewer">- أحمد م.</span>
-                </div>
-                <div class="review-item">
-                    <div class="stars">⭐⭐⭐⭐⭐</div>
-                    <p>"أفضل فرابيه في المدينة! أنصح ب وافل الشوكولاتة."</p>
-                    <span class="reviewer">- سارة ك.</span>
-                </div>
-                <div class="review-item">
-                    <div class="stars">⭐⭐⭐⭐⭐</div>
-                    <p>"خدمة رائعة وسموذي طبيعي. أكيد هكرر الزيارة!"</p>
-                    <span class="reviewer">- عمر ح.</span>
-                </div>
-            </div>
-        </section>
+        
         
         <section class="contact" id="contact">
-            <h2 class="section-title">اتصل بنا</h2>
+            <h2 class="section-title">عن هذا الموقع</h2>
             <div class="contact-info">
-                <strong>العنوان:</strong> التل الكبير، الإسماعيلية<br>
-                <strong>الهاتف:</strong> 01143737923<br>
-                <strong>البريد الإلكتروني:</strong> skitucafe@gmail.com<br>
-                <strong>إنستجرام:</strong> <a href="https://www.instagram.com/skitu.eg" target="_blank">skitu.eg</a><br>
-                <strong>فيسبوك:</strong> <a href="https://facebook.com/skitu.eg" target="_blank">Skitu Café</a>
+                <p><strong>Skitu Café كافيه خيالي.</strong> الصفحة دي نموذج تجريبي لموقع طلبات أونلاين، من مشاريع أحمد البركه الشخصية للتدريب على الواجهات. مفيش كافيه حقيقي، ولا طلبات بتوصل، ولا أسعار حقيقية.</p>
+                <p>لو حابب تشوف شغل تاني أو تتواصل:</p>
+                <p>
+                    <strong>جيت هاب:</strong> <a href="https://github.com/ahmedkhaledfathi2" target="_blank" rel="noopener">ahmedkhaledfathi2</a><br>
+                    <strong>البروفايل:</strong> <a href="https://ahmedkhaledfathi2.github.io/My-Portfolio/" target="_blank" rel="noopener">ahmedkhaledfathi2.github.io/My-Portfolio</a><br>
+                    <strong>البريد:</strong> <a href="mailto:ahmedkhaledb7@gmail.com">ahmedkhaledb7@gmail.com</a>
+                </p>
             </div>
-            
-            <!-- Google Maps Embed -->
-            <div style="margin: 2rem 0;">
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d397.13563104683254!2d31.782871561634355!3d30.55874191889109!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f81996533c4f09%3A0xbb5d0616642f2c1f!2z2LXZitiv2YTZitipINivLyDYqNiz2YXYqSDYudio2K_Yp9mE2LHYp9iy2YI!5e0!3m2!1sar!2seg!4v1761530204734!5m2!1sar!2seg" 
-                    width="100%" 
-                    height="250" 
-                    style="border:0; border-radius:10px;" 
-                    allowfullscreen 
-                    loading="lazy">
-                </iframe>
-            </div>
-
         </section>
     </div>
 
@@ -2290,11 +2268,6 @@ body.dark-mode .option-price {
         </div>
     </div>
 
-    <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/201143737923" class="whatsapp-float" target="_blank" title="اتصل بنا على الواتساب">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-
     <footer>
         <div class="footer-content">
             <div class="footer-section">
@@ -2305,10 +2278,9 @@ body.dark-mode .option-price {
                 <h4>تابعنا</h4>
                 <p>ابقَ على تواصل معنا عبر السوشيال ميديا</p>
                 <div class="social-links">
-                    <a href="https://www.instagram.com/skitu.eg" target="_blank" title="إنستجرام"><i class="fab fa-instagram"></i></a>
-                    <a href="https://www.facebook.com/share/1Gu2V2JaKR/" target="_blank" title="فيسبوك"><i class="fab fa-facebook"></i></a>
-                    <a href="https://wa.me/201143737923" target="_blank" title="واتساب"><i class="fab fa-whatsapp"></i></a>
-                    <a href="https://www.tiktok.com/@skitueg22?_t=ZS-90t4eI1yUhs&_r=1" target="_blank" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://github.com/ahmedkhaledfathi2" target="_blank" rel="noopener" title="جيت هاب"><i class="fab fa-github"></i></a>
+                    <a href="https://ahmedkhaledfathi2.github.io/My-Portfolio/" target="_blank" rel="noopener" title="البروفايل"><i class="fas fa-briefcase"></i></a>
+                    <a href="mailto:ahmedkhaledb7@gmail.com" title="البريد"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
             <div class="footer-section">
@@ -2586,7 +2558,6 @@ body.dark-mode .option-price {
 
         // --- دوال السلة (كما هي) ---
         let cart = [];
-        const CAFE_WHATSAPP = "201143737923"; 
 
         function addToCart(name, price) {
             const existingItem = cart.find(item => item.name === name);
@@ -2703,13 +2674,8 @@ ${orderNotes ? `📝 *ملاحظات:* ${orderNotes}\n` : ''}⏰ *وقت الط�
 
 شكرًا لاختيارك Skitu Café! ☕`;
 
-            const whatsappUrl = `https://wa.me/${CAFE_WHATSAPP}?text=${encodeURIComponent(whatsappMessage)}`;
-            window.open(whatsappUrl, '_blank');
-            
-            showToast(`تم إرسال طلبك! شكرًا لاختيارك Skitu Café 🎉`);
-            cart = [];
-            updateCartDisplay();
-            toggleCart();
+            // نسخة تجريبية: مفيش طلب حقيقي بيتبعت ولا رقم بيتفتح
+            showToast('دي نسخة تجريبية — الطلب مش هيتبعت لأي مكان 🙂');
         }
         
         function increaseQuantity(index) {
